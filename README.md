@@ -5,7 +5,6 @@
 **Siber güvenlik meraklısı · CTF oyuncusu · Geliştirici**
 
 [![Portfolyo](https://img.shields.io/badge/Portfolyo-Sitem-3fe4ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammet-emir-erikci.freebuff.site/)
-[![YouTube](https://img.shields.io/badge/YouTube-Ne%20Olurdu%3F-FF2E88?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Ne-Olurdu-TR)
 [![E-posta](https://img.shields.io/badge/E--posta-muhammetemn67%40gmail.com-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammetemn67@gmail.com)
 
 </div>
@@ -17,7 +16,6 @@
 - 🚩 CTF yarışmalarında forensics (adli analiz) ve güvenlik sorularıyla uğraşıyorum.
 - 💻 HTML, JavaScript ve Python ile projeler yapıyorum; animasyonlu ve neon tasarımları seviyorum.
 - 🤖 Bilgisayarı asistan gibi yöneten sesli **MamiAI** masaüstü asistanını geliştirdim.
-- 🎬 YouTube'da komik "X olsa ne olurdu?" videoları yaptığım **Ne Olurdu?** kanalım var.
 
 ## 🚀 Projeler
 
