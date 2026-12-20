@@ -21,8 +21,8 @@
 
 | Proje | Ne? |
 | --- | --- |
-| 🔮 [Prizma](https://github.com/LegendMamii/Prizma) | Tek dosyalık roguelite tuğla kırma oyunu. Prizma kristalleri topu böler, patlayıcı kristaller zincir kurar. |
-| 🛡️ [Siber Güvenlik Öğren](https://legendmamii.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
+| 🔮 [Prizma](https://github.com/muhammetemirerikci/Prizma) | Tek dosyalık roguelite tuğla kırma oyunu. Prizma kristalleri topu böler, patlayıcı kristaller zincir kurar. |
+| 🛡️ [Siber Güvenlik Öğren](https://muhammetemirerikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
 | 🤖 MamiAI | Kişisel yapay zekâ masaüstü asistanı (Windows). |
 
 ## 🏆 CTF
