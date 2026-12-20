@@ -21,7 +21,7 @@
 
 | Proje | Ne? |
 | --- | --- |
-| 🤖 [MamiAI](https://github.com/MuhammetEmirErikci/MamiAI) | Kişisel yapay zekâ masaüstü asistanı: bilgisayarı yönetir, Türkçe sesli komut alır, sohbet eder (Windows). |
+| 🤖 [MamiAI](https://github.com/MuhammetEmirErikci/MamiAI) | Muhammet Emir Erikci tarafından üretilen kişisel yapay zekâ masaüstü asistanı: bilgisayarı yönetir, Türkçe sesli komut alır, sohbet eder (Windows). |
 | 🛡️ [Siber Güvenlik Öğren](https://MuhammetEmirErikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
 
 ## 🏆 CTF
