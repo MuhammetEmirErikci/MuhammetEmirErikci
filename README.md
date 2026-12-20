@@ -13,7 +13,7 @@
 
 - 🎓 Pendik İTO Mesleki ve Teknik Anadolu Lisesi, Bilişim Teknolojileri.
 - 🛡️ Okulun siber kulübü **PİTO EduBounty** üyesiyim.
-- 🚩 CTF yarışmalarında forensics (adli analiz) ve güvenlik sorularıyla uğraşıyorum.
+- 🚩 CTF yarışmalarında her kategoriden sorularla uğraşıyorum.
 - 💻 HTML, JavaScript ve Python ile projeler yapıyorum; animasyonlu ve neon tasarımları seviyorum.
 - 🤖 Bilgisayarı asistan gibi yöneten sesli **MamiAI** masaüstü asistanını geliştirdim.
 
@@ -21,8 +21,8 @@
 
 | Proje | Ne? |
 | --- | --- |
-| 🔮 [Prizma](https://github.com/muhammetemirerikci/Prizma) | Tek dosyalık roguelite tuğla kırma oyunu. Prizma kristalleri topu böler, patlayıcı kristaller zincir kurar. |
-| 🛡️ [Siber Güvenlik Öğren](https://muhammetemirerikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
+| 🔮 [Prizma](https://github.com/MuhammetEmirErikci/Prizma) | Tek dosyalık roguelite tuğla kırma oyunu. Prizma kristalleri topu böler, patlayıcı kristaller zincir kurar. |
+| 🛡️ [Siber Güvenlik Öğren](https://MuhammetEmirErikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
 | 🤖 MamiAI | Kişisel yapay zekâ masaüstü asistanı (Windows). |
 
 ## 🏆 CTF
