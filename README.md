@@ -21,9 +21,8 @@
 
 | Proje | Ne? |
 | --- | --- |
-| 🔮 [Prizma](https://github.com/MuhammetEmirErikci/Prizma) | Tek dosyalık roguelite tuğla kırma oyunu. Prizma kristalleri topu böler, patlayıcı kristaller zincir kurar. |
+| 🤖 [MamiAI](https://github.com/MuhammetEmirErikci/MamiAI) | Kişisel yapay zekâ masaüstü asistanı: bilgisayarı yönetir, Türkçe sesli komut alır, sohbet eder (Windows). |
 | 🛡️ [Siber Güvenlik Öğren](https://MuhammetEmirErikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
-| 🤖 MamiAI | Kişisel yapay zekâ masaüstü asistanı (Windows). |
 
 ## 🏆 CTF
 
