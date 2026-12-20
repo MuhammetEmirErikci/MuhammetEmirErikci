@@ -12,7 +12,7 @@
 ## 🧑‍💻 Hakkımda
 
 - 🎓 Pendik İTO Mesleki ve Teknik Anadolu Lisesi, Bilişim Teknolojileri.
-- 🛡️ Okulun siber kulübü **PİTO EduBounty** ve **Last Of Ctf** takımı üyesiyim.
+- 🛡️ Okulun siber kulübü **PİTO EduBounty** üyesiyim.
 - 🚩 CTF yarışmalarında forensics (adli analiz) ve güvenlik sorularıyla uğraşıyorum.
 - 💻 HTML, JavaScript ve Python ile projeler yapıyorum; animasyonlu ve neon tasarımları seviyorum.
 - 🤖 Bilgisayarı asistan gibi yöneten sesli **MamiAI** masaüstü asistanını geliştirdim.
@@ -27,10 +27,9 @@
 
 ## 🏆 CTF
 
-| Yarışma | Takım | Derece |
-| --- | --- | --- |
-| SKüp (S³) CTF 2026 | Last Of Ctf | 26 takım arasında 7. |
-| HITCON CTF 2026 | PİTO EduBounty | 71. (dünya sıralaması 1577) |
+| Yarışma | Derece |
+| --- | --- |
+| HITCON CTF 2026 | 71. (dünya sıralaması 1577) |
 
 ## 🧰 Kullandıklarım
 
