@@ -29,6 +29,7 @@
 | Yarışma | Derece |
 | --- | --- |
 | HITCON CTF 2026 | 71. (dünya sıralaması 1577) |
+| SküpCTF | 7.lik) |
 
 ## 🧰 Kullandıklarım
 
