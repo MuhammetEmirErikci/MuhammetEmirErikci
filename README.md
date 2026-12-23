@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=1200&color=00F0FF&background=05070F00&center=true&vCenter=true&width=900&height=170&lines=root%40muhammet%3A~%24+whoami;muhammetemirerikci;Muhammet+Emir+Erikci" alt="root@muhammet:~$ whoami" width="900">
+
 # 👋 Merhaba, ben Muhammet Emir Erikci
 
 **Siber güvenlik meraklısı · CTF oyuncusu · Geliştirici**
