@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://pomf2.lain.la/f/w84lapb8.gif" alt="root@muhammet:~$ whoami — muhammetemirerikci" width="100%">
+<img src="https://pomf2.lain.la/f/5m2d32ah.gif" alt="Muhammet Emir Erikci" width="100%">
 
 # 👋 Merhaba, ben Muhammet Emir Erikci
 
