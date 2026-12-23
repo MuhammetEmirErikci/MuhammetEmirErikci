@@ -23,8 +23,9 @@
 
 | Proje | Ne? |
 | --- | --- |
-| 🤖 [MamiAI](https://github.com/MuhammetEmirErikci/MamiAI) | Muhammet Emir Erikci tarafından üretilen kişisel yapay zekâ masaüstü asistanı: bilgisayarı yönetir, Türkçe sesli komut alır, sohbet eder (Windows). |
-| 🛡️ [Siber Güvenlik Öğren](https://MuhammetEmirErikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika. |
+| 🤖 [MamiAI](https://github.com/MuhammetEmirErikci/MamiAI) | Muhammet Emir Erikci tarafından üretilen kişisel yapay zekâ masaüstü asistanı: bilgisayarı yönetir, Türkçe sesli komut alır, sohbet eder (Windows, v10.5). |
+| 🧪 [Virüs Lab](https://github.com/MuhammetEmirErikci/Virus-Lab) | Zararsız virüs simülasyonlarıyla siber güvenlik eğitimi veren Windows uygulaması (v1.2.0, 18 virüs). |
+| 🛡️ [Siber Güvenlik Öğren](https://MuhammetEmirErikci.github.io/Siber-Guvenlik-Ogren/) | Siber güvenliğe yeni başlayanlar için interaktif öğrenme platformu: modüller, lablar, CTF ve sertifika (v1.4). |
 
 ## 🏆 CTF
 
